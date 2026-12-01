@@ -1,28 +1,16 @@
-![image alt](https://github.com/caneyyyhhh/caneyyyhhh/blob/0f376a9cde3fd8881438622dbe9d2f4e4219ba44/ae1181f2fe0b92c56586b5e624ffa61a.jpg)
+![image alt](https://github.com/caneyyyhhh/caneyyyhhh/blob/e925cf7ceb5241c22d7b4911ee1315020b4e62b3/edcf60a0cc86bb384245248e01a9a04d.jpg)
 
+> caney here.
+>i'm demigirl so i prefer she/they prns.
+>sexualities r pansexual & asexual.
+>i'm cheerful and talkitive once i get comfortable with you.
+>dni: homophobic, racist, transphobic, dark shippers, pro shippers, etc.
+>int: i like being friends with cheerful people and friendly ones, someone who  understands you and doesn't have you as a side friend when their "special" friend is gone. ![image alt](https://github.com/caneyyyhhh/caneyyyhhh/blob/3b4760b389c8c06340fa9c217cec4baa4c78fb36/e3b2fb150268d6c20d7bcd687c0e7105.png)
+>i treat everyone equally and i do not have favorites, everyone should be treated with respect and as someone who matters.
+>i don't like people who think they r all high and mighty and treat others like they don't matter. (targeted to pony town players)
+>i don't like too much sexual jokes, everything has limit.
+>i like to call my friends losers so don't take it personally, not everything i say is srs. 89% of times i'm being satire.
+>i tend to switch my personalities and mood quickly, cant control it.
+>i like making friends so feel free to interact with me and be friends.
 
-   ## 𝚠𝚎𝚕𝚌𝚘𝚖𝚎 𝚝𝚘 𝚖𝚢 𝚐𝚒𝚝 .✦ ݁˖
-
-
-   𝚖𝚢 𝚗𝚊𝚖𝚎 𝚒𝚜 𝚌𝚊𝚗𝚎𝚢, 𝚢𝚘𝚞 𝚌𝚊𝚗 𝚌𝚊𝚕𝚕 𝚖𝚎 𝚊𝚗𝚢𝚝𝚑𝚒𝚗𝚐 𝚢𝚘𝚞 𝚠𝚊𝚗𝚝, 𝚗𝚒𝚌𝚔𝚗𝚊𝚖𝚎𝚜 𝚕𝚒𝚔𝚎 𝚌𝚊𝚗𝚎, 𝚌𝚊𝚗, 𝚎𝚝𝚌.
-
-
-   ## "𝚠𝚑𝚢 𝚜𝚑𝚘𝚞𝚕𝚍 𝚒 𝚏𝚘𝚕𝚕𝚘𝚠 𝚢𝚘𝚞?"
-
-
-   𝚠𝚎𝚕𝚕 𝚒𝚍𝚔 𝚞 𝚌𝚊𝚗 𝚏𝚘𝚕𝚕𝚘𝚠 𝚖𝚎 𝚊𝚗𝚍 𝚋𝚎 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚠 𝚖𝚎 𝚒𝚏 𝚞 𝚠𝚊𝚗𝚗𝚊, 𝚒𝚕𝚕 𝚏𝚘𝚕𝚕𝚘𝚠 𝚋𝚊𝚌𝚔.
-
-
-   # (𝚒𝚖 𝚗𝚘𝚝 𝚛𝚕𝚢 𝚊𝚌𝚝𝚒𝚟𝚎 𝚑𝚎𝚛𝚎 𝚜𝚘 𝚒 𝚖𝚒𝚐𝚑𝚝 𝚏𝚘𝚕𝚕𝚘𝚠 𝚢𝚘𝚞 𝚕𝚊𝚝𝚎)
-
- 
-   ## 𝚁𝙴𝚂𝚃 𝚈𝙾𝚄 𝙲𝙰𝙽 𝚂𝙴𝙴 𝙾𝙽 𝙼𝚈 𝚂𝚃𝚁𝙰𝚆 𝙿𝙰𝙶𝙴!
-
-
-   ಄ ⡞⠳⣄⣀⣠⠞⢷ ֹ۪ ಄
-   
-
-   # 𝚏𝚎𝚎𝚕 𝚏𝚛𝚎𝚎 𝚝𝚘 𝚒𝚗𝚝𝚎𝚛𝚊𝚌𝚝 𝚠𝚒𝚝𝚑 𝚖𝚎 𝚊𝚗𝚍 𝚍𝚘𝚗𝚝 𝚋𝚎 𝚜𝚑𝚢
-
-
-![image alt](https://github.com/caneyyyhhh/caneyyyhhh/blob/f70a782a387ebc13672f08fe7c5ba168c4e4ef5b/eb7a0e70f07a4d31ba1f83d8ae32240e.jpg)
+![image alt](https://github.com/caneyyyhhh/caneyyyhhh/blob/ea20518f39607ca4e1e60bd2ad6ded9c29edbd4f/7feef1b611baa292f900c965a6df18fe.png)
