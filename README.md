@@ -1,16 +1,27 @@
 ![image alt](https://github.com/caneyyyhhh/caneyyyhhh/blob/e925cf7ceb5241c22d7b4911ee1315020b4e62b3/edcf60a0cc86bb384245248e01a9a04d.jpg)
 
 𑄝੭ caney here.
+
 𑄝੭ i'm demigirl so i prefer she/they prns.
+
 𑄝੭ sexualities r pansexual & asexual.
+
 𑄝੭ i'm cheerful and talkitive once i get comfortable with you.
+
 𑄝੭ dni: homophobic, racist, transphobic, dark shippers, pro shippers, etc.
+
 𑄝੭ int: i like being friends with cheerful people and friendly ones, someone who  understands you and doesn't have you as a side friend when their "special" friend is gone. 
+
 𑄝੭ i treat everyone equally and i do not have favorites, everyone should be treated with respect and as someone who matters.
+
 𑄝੭ i don't like people who think they r all high and mighty and treat others like they don't matter. (targeted to pony town players)
+
 𑄝੭ i don't like too much sexual jokes, everything has limit.
+
 𑄝੭ i like to call my friends losers so don't take it personally, not everything i say is srs. 89% of times i'm being satire.
+
 𑄝੭ i tend to switch my personalities and mood quickly, cant control it.
+
 𑄝੭ i like making friends so feel free to interact with me and be friends.
 
 ![image alt](https://github.com/caneyyyhhh/caneyyyhhh/blob/ea20518f39607ca4e1e60bd2ad6ded9c29edbd4f/7feef1b611baa292f900c965a6df18fe.png)
