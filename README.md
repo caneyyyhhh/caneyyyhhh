@@ -24,4 +24,4 @@
 
 𑄝੭ i like making friends so feel free to interact with me and be friends.
 
-![image alt](https://github.com/caneyyyhhh/caneyyyhhh/blob/ea20518f39607ca4e1e60bd2ad6ded9c29edbd4f/7feef1b611baa292f900c965a6df18fe.png)
+![image alt](https://github.com/caneyyyhhh/caneyyyhhh/blob/f0c829dc56f732801ab8d54d3e99e8f72a93d65e/e33f050d56e28d3cdc2f17e9e83b6a05.jpg)
