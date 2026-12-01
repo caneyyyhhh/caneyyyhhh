@@ -1,6 +1,6 @@
 ![image alt](https://github.com/caneyyyhhh/caneyyyhhh/blob/e925cf7ceb5241c22d7b4911ee1315020b4e62b3/edcf60a0cc86bb384245248e01a9a04d.jpg)
 
-###                                   "There's nothing crueler than letting a dream end midway."
+#                   "There's nothing crueler than letting a dream end midway."
 
 𑄝੭ caney here.
 
