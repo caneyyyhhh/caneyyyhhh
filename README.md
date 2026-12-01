@@ -32,4 +32,6 @@
 
 [guns.lol](https://guns.lol/caney.canh)
 
+[strawpage](https://caneazuazuree.straw.page/) (its old, will be changed soon.)
+
 ![image alt](https://github.com/caneyyyhhh/caneyyyhhh/blob/f0c829dc56f732801ab8d54d3e99e8f72a93d65e/e33f050d56e28d3cdc2f17e9e83b6a05.jpg)
