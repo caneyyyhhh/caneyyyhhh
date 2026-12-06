@@ -2,7 +2,9 @@
 
 #                   "There's nothing crueler than letting a dream end midway."ـــﮩ٨ـ
 
-𑄝੭ caney here.
+## CHECK LINKS DONN.
+
+𑄝੭ caney here. 
 
 𑄝੭ i'm demigirl so i prefer she/they prns.
 
@@ -25,6 +27,10 @@
 𑄝੭ i tend to switch my personalities and mood quickly, cant control it.
 
 𑄝੭ i like making friends so feel free to interact with me and be friends.
+
+𑄝੭ eraserjoke , erasermic , hotwings , shotomomo , dekuchako , togachako , tsukoyami INT PLS ! ! !
+
+𑄝੭ bakudeku , shotodeku , dabi x toga , bakuchako , shoto x bakugo , jiromomo please do NOT int... idc if u ship it, as long as u dont int w those ships its ok.
 
 ## links ----
 
